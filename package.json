@@ -1,0 +1,33 @@
+{
+  "name": "homebridge-bravia-ircc",
+  "version": "1.0.0",
+  "description": "Homebridge plugin for pre-Android Sony Bravia TVs via IRCC-IP (Media Remote protocol)",
+  "license": "MIT",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gdickinson/bravia-ircc-homebridge.git"
+  },
+  "homepage": "https://github.com/gdickinson/bravia-ircc-homebridge#readme",
+  "bugs": {
+    "url": "https://github.com/gdickinson/bravia-ircc-homebridge/issues"
+  },
+  "keywords": [
+    "homebridge-plugin",
+    "sony",
+    "bravia",
+    "tv",
+    "ircc",
+    "homekit"
+  ],
+  "engines": {
+    "node": ">=18",
+    "homebridge": "^1.6.0 || ^2.0.0"
+  },
+  "files": [
+    "index.js",
+    "config.schema.json",
+    "README.md",
+    "LICENSE"
+  ]
+}

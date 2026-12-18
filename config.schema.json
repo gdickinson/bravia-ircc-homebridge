@@ -1,0 +1,37 @@
+{
+  "pluginAlias": "BraviaIRCC",
+  "pluginType": "platform",
+  "singular": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Name",
+        "type": "string",
+        "required": true,
+        "default": "Bravia TV"
+      },
+      "ip": {
+        "title": "TV IP address",
+        "type": "string",
+        "required": true,
+        "placeholder": "192.168.1.100"
+      },
+      "mac": {
+        "title": "TV MAC address (for Wake-on-LAN, optional)",
+        "type": "string",
+        "placeholder": "00:11:22:33:44:55"
+      },
+      "model": {
+        "title": "TV model (shown in HomeKit, optional)",
+        "type": "string",
+        "placeholder": "KDL-55HX850"
+      },
+      "inputs": {
+        "title": "Inputs (comma-separated IRCC input names: Hdmi1,Hdmi2,Hdmi3,Hdmi4,Component,Video)",
+        "type": "string",
+        "default": "Hdmi1,Hdmi2,Hdmi3,Hdmi4"
+      }
+    }
+  }
+}
