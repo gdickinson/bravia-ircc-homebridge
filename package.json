@@ -1,6 +1,6 @@
 {
   "name": "homebridge-bravia-ircc",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Homebridge plugin for pre-Android Sony Bravia TVs via IRCC-IP (Media Remote protocol)",
   "license": "MIT",
   "main": "index.js",
