@@ -86,12 +86,22 @@ These are limitations of the TVs, not of the plugin:
 
 ## Installation
 
+The plugin is published on npm as
+[`homebridge-bravia-ircc`](https://www.npmjs.com/package/homebridge-bravia-ircc).
+
 ### Homebridge UI
 
 Search for `homebridge-bravia-ircc` in the Plugins tab and install, then
 configure it in the plugin settings.
 
 ### Manual
+
+```sh
+npm install -g homebridge-bravia-ircc
+```
+
+Or, for a Homebridge install with its own `node_modules` (e.g. the
+Homebridge Pi image):
 
 ```sh
 cd /var/lib/homebridge   # or wherever your Homebridge install lives
